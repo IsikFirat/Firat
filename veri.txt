@@ -1,0 +1,3 @@
+O	123456789	fırat ışık
+D	12	ag temelleri	1	8	10
+O	2518009021	ahmet tuğ
